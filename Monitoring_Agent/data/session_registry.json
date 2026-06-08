@@ -1,0 +1,224 @@
+[
+  {
+    "user_id": "oparch19@gmail.com",
+    "session_id": "45e39c52-e3df-4c52-87eb-eb3ed88e44bc",
+    "login_timestamp": "2026-02-27T16:41:51.840751",
+    "is_active": true
+  },
+  {
+    "user_id": "oparch19@gmail.com",
+    "session_id": "f3df9f95-cf80-461d-8f9c-30bf315b6172",
+    "login_timestamp": "2026-02-27T16:46:00.647512",
+    "is_active": true
+  },
+  {
+    "user_id": "oparch19@gmail.com",
+    "session_id": "56b62657-e892-4a90-a031-9c041cbaba3c",
+    "login_timestamp": "2026-02-27T16:49:49.663043",
+    "is_active": false
+  },
+  {
+    "user_id": "oparch19@gmail.com",
+    "session_id": "b4f05ec7-4704-41ab-8695-c7ffa5aa1293",
+    "login_timestamp": "2026-02-27T16:52:12.696597",
+    "is_active": false
+  },
+  {
+    "user_id": "oparch19@gmail.com",
+    "session_id": "574a6380-b149-4f50-8150-4783c3c09967",
+    "login_timestamp": "2026-02-27T16:56:05.576019",
+    "is_active": false
+  },
+  {
+    "user_id": "oparch19@gmail.com",
+    "session_id": "70c7a571-717b-48d5-a015-1978c78bf4e5",
+    "login_timestamp": "2026-02-27T16:59:31.618467",
+    "is_active": false
+  },
+  {
+    "user_id": "oparch19@gmail.com",
+    "session_id": "4d394fc4-f8a1-4985-8c68-914d7b1fc67d",
+    "login_timestamp": "2026-02-27T17:11:01.593517",
+    "is_active": false
+  },
+  {
+    "user_id": "oparch19@gmail.com",
+    "session_id": "07c6aa62-413b-4cf2-b9ab-a37f6f21189e",
+    "login_timestamp": "2026-02-27T17:50:49.326245",
+    "is_active": false
+  },
+  {
+    "user_id": "oparch19@gmail.com",
+    "session_id": "a08202b0-32cc-4538-ab4d-e5ed111f334f",
+    "login_timestamp": "2026-02-27T18:08:52.544054",
+    "is_active": false
+  },
+  {
+    "user_id": "oparch19@gmail.com",
+    "session_id": "0f2e3cad-f0c4-4820-a1f7-7fb269970529",
+    "login_timestamp": "2026-02-27T18:57:37.491191",
+    "is_active": false
+  },
+  {
+    "user_id": "oparch19@gmail.com",
+    "session_id": "385d1699-8b32-46ad-92e5-16aca3d086a0",
+    "login_timestamp": "2026-02-27T19:22:45.352311",
+    "is_active": false
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "ed7437ac-a40a-47cf-b168-cb3d9b917d86",
+    "login_timestamp": "2026-02-27T19:38:48.403295",
+    "is_active": false
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "5a0100bc-7ad2-4e48-a33a-c700fa259ee3",
+    "login_timestamp": "2026-02-27T19:44:44.810511",
+    "is_active": false
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "edf36b47-703b-486c-abbd-3215c1cf9ac4",
+    "login_timestamp": "2026-02-27T19:50:02.356336",
+    "is_active": false
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "191ea5ad-3f51-47c0-9a88-afeed521f262",
+    "login_timestamp": "2026-02-27T19:54:33.246709",
+    "is_active": false
+  },
+  {
+    "user_id": "smile@gmail.com",
+    "session_id": "ad8a0be2-a1e8-4113-9ab2-c1184bb4d273",
+    "login_timestamp": "2026-03-09T17:14:20.754263",
+    "is_active": false
+  },
+  {
+    "user_id": "nandinisingh1225@gmail.com",
+    "session_id": "2dcc1109-8267-40ae-9828-e8f396c08136",
+    "login_timestamp": "2026-03-10T13:40:44.401078",
+    "is_active": false
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "b10e021c-5750-4079-a23a-7da7e0eb82a3",
+    "login_timestamp": "2026-03-17T17:15:20.889343",
+    "is_active": false
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "2c3e7d5f-0540-45ad-a9d0-7fc73e03d109",
+    "login_timestamp": "2026-03-17T17:55:26.566367",
+    "is_active": false
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "f1ab3173-7557-49c5-b8c5-0088687cee4b",
+    "login_timestamp": "2026-03-17T18:04:44.881058",
+    "is_active": false
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "22168cbd-b560-4152-951a-ec38916e5f25",
+    "login_timestamp": "2026-03-17T19:25:15.864888",
+    "is_active": false
+  },
+  {
+    "user_id": "oparch19@gmail.com",
+    "session_id": "92864359-9fa4-46aa-ae68-54b47ab62aec",
+    "login_timestamp": "2026-03-23T13:12:02.237824",
+    "is_active": false
+  },
+  {
+    "user_id": "oparch19@gmail.com",
+    "session_id": "57edd8c7-2cfa-4435-98e0-deaae472944b",
+    "login_timestamp": "2026-03-23T13:25:14.926662",
+    "is_active": false
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "ca564f98-f4d6-4136-9dc3-f23ce7e61f54",
+    "login_timestamp": "2026-03-26T11:42:48.563737",
+    "is_active": true
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "91f4d4de-a9bb-42cb-87f3-0b96852c3030",
+    "login_timestamp": "2026-03-26T11:44:24.008133",
+    "is_active": true
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "f320ba97-2542-444f-951a-280be77284a8",
+    "login_timestamp": "2026-03-26T11:53:11.379143",
+    "is_active": true
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "a4166605-9e1f-4b48-a175-66479c957851",
+    "login_timestamp": "2026-03-26T12:10:23.504240",
+    "is_active": true
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "cdac79d6-d416-4a2d-8060-8f3639b7b4be",
+    "login_timestamp": "2026-03-26T12:27:23.080852",
+    "is_active": true
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "3b3f46ab-019f-4c6e-b9cf-bb4ebd60ccd3",
+    "login_timestamp": "2026-03-26T12:30:08.554448",
+    "is_active": true
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "4617b2c8-43a2-4164-81f3-ba93d09f7425",
+    "login_timestamp": "2026-03-26T12:33:06.343799",
+    "is_active": true
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "d26839bb-e8b5-412a-8f08-aaec1cf2a4ac",
+    "login_timestamp": "2026-03-26T12:37:33.378706",
+    "is_active": false
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "2f9242d8-2f60-4091-b281-caf215120eb8",
+    "login_timestamp": "2026-03-26T12:52:05.581444",
+    "is_active": false
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "ae03ffbc-d013-418c-b656-d252c9eb9707",
+    "login_timestamp": "2026-03-27T16:37:27.333890",
+    "is_active": false
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "918cc08a-a805-4f69-bedd-b565f17fa87f",
+    "login_timestamp": "2026-03-30T18:56:34.926882",
+    "is_active": false
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "389d6d99-ba4f-47d3-aa1c-ebeeeea2c634",
+    "login_timestamp": "2026-03-31T13:35:51.531385",
+    "is_active": false
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "c702fd53-19b8-45be-8bd8-f58075257f61",
+    "login_timestamp": "2026-03-31T16:04:59.915247",
+    "is_active": true
+  },
+  {
+    "user_id": "oparchon@gmail.com",
+    "session_id": "2f88728a-5ca7-43af-b8f6-5f9af50a61b0",
+    "login_timestamp": "2026-03-31T16:08:37.353693",
+    "is_active": false
+  }
+]
